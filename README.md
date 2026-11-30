@@ -36,16 +36,6 @@ The gallery reads the public files in this repository. New PNG uploads appear wh
 | 🛠️ Workshops | Workshops, seminars and training |
 | 🌟 Other achievements | Participation, volunteering and recognition |
 
-## ⬆️ Add a certificate
-
-1. Open **Add file → Upload files** in this repository.
-2. Upload your **PNG** images and select **Commit changes**.
-3. Refresh the gallery to see the new certificates.
-
-Upload images here directly or place them in folders. Both work. JPG, JPEG and WebP images are also supported.
-
-**Suggested names:** `2026-11-30_University_Event-Name.png` or `2026-12-01_Contest_Contest-Name.png`. Clear file names become readable card titles. Dates at the beginning help sort the collection; they are file-name dates, not verified issue dates.
-
 <details>
 <summary><strong>💡 Optional organization</strong></summary>
 
